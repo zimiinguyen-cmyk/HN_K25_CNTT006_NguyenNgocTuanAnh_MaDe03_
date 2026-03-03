@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let players = [
+            { id: 1, name: "Nguyễn Ngọc A", position: "Thủ Môn", age: 19, transferValue: 500, weakFoot: 2/5},
+            { id: 2, name: "Nguyễn Minh B", position: "Hậu Vệ", age: 22, transferValue: 900, weakFoot: 3/5},
+            { id: 3, name: "Nguyễn Ngọc C", position: "Tiền vệ", age: 19, transferValue: 600, weakFoot: 3/5},
+            { id: 4, name: "Nguyễn Kim D", position: "Tiền đạo", age: 20, transferValue: 800, weakFoot: 4/5},
+            { id: 5, name: "Nguyễn Long E", position: "Tiền vệ", age: 19, transferValue: 600, weakFoot: 4/5}
+        ];
+        let menu = +prompt(`
+        QUẢN LÝ ĐỘI HÌNH CẦU THỦ NGOẠI HẠNG ANH
+        ----------------------------------------
+        1. Xem toàn bộ danh sách cầu thủ
+        2. Thêm cầu thủ mới
+        3. Xóa cầu thủ
+        4. Cập nhật thông tin cầu thủ
+        5. Tìm kiếm cầu thủ
+        6. Lọc cầu thủ theo vị trí + tổng giá trị chuyển nhượng vị trí
+        7. Sắp xếp danh sách cầu thủ
+        8. Thống kê đội bóng
+        0. Thoát chương trình
+        ----------------------------------------
+        Nhập lựa chọn của bạn (0-8):
+        `);
+        let choice;
+        do {
+            switch (choice) {
+                case 1:
+                    let footballPlayer = (function(id, name, position, age, transferValue, weakFoot){
+                        console.log(players.id, player.name, players.position, players.age, players.transferValue, players.weakFoot);});
+                    break;
+                case 2:
+                    let footballPlayer1 = (function(playerList){
+                        return playerList.every(function(player){
+                        });
+                    });
+                    break;
+                case 3:
+                    let newplayer2 = +prompt("Nhập cầu thủ mới: ");
+                    let newplayer1 = (function(playerList){
+                        return playerList.push(newplayer);
+                    }); 
+
+                    newplayer.id = id;
+                    newplayer.name = name;
+                    newplayer.position = position;
+                    newplayer.age = age;
+                    newplayer.transferValue = transferValue;
+                    newplayer.weakFoot = weakFoot;
+                    if(newplayer.id === players.id){
+                        console.log("ID đã tồi tại!");
+                    }else console.log(newplayer.id);
+
+                    if(newplayer.name === plyers.name){
+                        console.log("Câu thủ này đã có trong đội!")
+                    } else console.log(newplayer.name);
+
+                    if (16 <= age && age <= 41){
+                        console.log(newplayer.age);
+                    } else console.log("Tuổi không hợp lệ");
+
+                    console.log(newplayer.transferValue);
+
+                    if(1 <= weakFoot && weakFoot <= 5){
+                        console.log(newplayer.weakFoot);
+                    } else console.log("Lỗi");
+                    break;
+                case 4:
+                    break;
+                case 5:
+                    break;
+                case 6:
+                    break;
+                case 7:
+                    break;
+                case 8:
+                    break;
+                case 0:
+                    break;
+            }
+        } while (choice !== 0);
+    </script>
+</body>
+
+</html>
